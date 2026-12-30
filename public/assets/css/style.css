@@ -1,0 +1,6 @@
+body { background: #f7f8fb; color: #172033; }
+.hero { background: linear-gradient(120deg,#172554,#2563eb); color:#fff; border-radius:1.25rem; padding:3rem; }
+.product-card { border:0; border-radius:1rem; overflow:hidden; box-shadow:0 8px 24px rgba(15,23,42,.06); height:100%; }
+.product-card img { height:210px; object-fit:cover; background:#e5e7eb; }
+.price { font-size:1.2rem; font-weight:700; }
+.panel { background:#fff; border:1px solid #e8ebf1; border-radius:1rem; padding:1.25rem; }
